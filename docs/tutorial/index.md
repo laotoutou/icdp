@@ -44,8 +44,8 @@ node playground/cdp-client.mjs
 ```
 
 The script reads `/json/version`, opens its `webSocketDebuggerUrl`, discovers
-Targets, attaches to the first one with `flatten: true`, and sends three
-Session-scoped commands:
+Targets, attaches to the first page Target with `flatten: true`, and sends
+three Session-scoped commands:
 
 ```text
 Runtime.evaluate

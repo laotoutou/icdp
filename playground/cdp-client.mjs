@@ -57,7 +57,7 @@ try {
   const { targetInfos } = await send("Target.getTargets");
   const target = requestedTargetId
     ? targetInfos.find(({ targetId }) => targetId === requestedTargetId)
-    : targetInfos[0];
+    : targetInfos.find(({ type }) => type === "page");
   if (!target) throw new Error("No matching Target is available");
 
   const { sessionId } = await send("Target.attachToTarget", {
